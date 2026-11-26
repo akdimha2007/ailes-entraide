@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://akdimha2007.github.io/ailes-entraide/sitemap.xml

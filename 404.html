@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page introuvable — Les Ailes de l'Entraide</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/jpeg" href="images/logo.jpeg">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .error-page {
+      min-height: 70vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 80px 16px;
+    }
+    .error-code {
+      font-size: clamp(6rem, 20vw, 12rem);
+      font-weight: 800;
+      line-height: 1;
+      background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 16px;
+    }
+    .error-title {
+      font-size: clamp(1.5rem, 4vw, 2.5rem);
+      margin-bottom: 16px;
+      color: var(--color-heading);
+    }
+    .error-desc {
+      font-size: 1.1rem;
+      color: var(--color-text-muted);
+      max-width: 480px;
+      margin: 0 auto 40px;
+    }
+    .error-actions {
+      display: flex;
+      gap: 16px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== En-tête ===== -->
+  <header class="site-header">
+    <nav class="navbar container">
+      <a href="index.html" class="logo">
+        <img src="images/logo.jpeg" alt="Logo Les Ailes de l'Entraide" class="logo-icon">
+        <span>Les Ailes de l'<span>Entraide</span></span>
+      </a>
+      <ul class="nav-menu">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="a-propos.html">À propos</a></li>
+        <li><a href="sourds-muets.html">Sourds &amp; Muets</a></li>
+        <li><a href="nos-actions.html">Nos actions</a></li>
+        <li><a href="podcasts.html">Podcasts</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="don.html" class="nav-cta">Faire un don</a></li>
+      </ul>
+      <button type="button" class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ===== Contenu principal ===== -->
+  <main>
+    <div class="error-page">
+      <div>
+        <div class="error-code">404</div>
+        <h1 class="error-title">Page introuvable</h1>
+        <p class="error-desc">La page que vous cherchez n'existe pas ou a été déplacée. Revenez à l'accueil pour continuer votre navigation.</p>
+        <div class="error-actions">
+          <a href="index.html" class="btn btn-primary">Retour à l'accueil</a>
+          <a href="contact.html" class="btn btn-outline">Nous contacter</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ===== Pied de page ===== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="index.html" class="logo">
+          <img src="images/logo.jpeg" alt="Logo Les Ailes de l'Entraide" class="logo-icon">
+          Les Ailes de l'Entraide
+        </a>
+        <p>Association solidaire dédiée à l'accompagnement des orphelins et des personnes en situation difficile.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="nos-actions.html">Nos actions</a></li>
+          <li><a href="podcasts.html">Podcasts</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Ressources</h4>
+        <ul>
+          <li><a href="don.html">Faire un don</a></li>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+          <li><a href="politique-confidentialite.html">Confidentialité</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li>📞 <a href="tel:+33783213570" style="color:inherit;">+33 7 83 21 35 70</a></li>
+          <li style="display:flex;align-items:baseline;gap:6px;"><span>✉️</span><a href="mailto:lesailesdelentraide59@gmail.com" style="color:inherit;white-space:nowrap;font-size:0.82rem;">lesailesdelentraide59@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Les Ailes de l'Entraide. Tous droits réservés.</span>
+      <div style="display:flex;gap:16px;flex-wrap:wrap;justify-content:center;">
+        <a href="mentions-legales.html" style="color:inherit;">Mentions légales</a>
+        <a href="politique-confidentialite.html" style="color:inherit;">Politique de confidentialité</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
